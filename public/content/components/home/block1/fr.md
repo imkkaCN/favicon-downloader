@@ -1,6 +1,6 @@
-## Qu'est-ce que FaviconExtractor ?
+## Qu'est-ce que IMKKA 图标提取 ?
 
-FaviconExtractor est un outil en ligne puissant et gratuit qui vous permet de vérifier et de télécharger instantanément les favicons de n'importe quel site web. Avec un support pour plusieurs tailles allant de 16x16 à 512x512, notre outil vous garantit d'obtenir le favicon parfait pour vos besoins de projet.
+IMKKA 图标提取 est un outil en ligne puissant et gratuit qui vous permet de vérifier et de télécharger instantanément les favicons de n'importe quel site web. Avec un support pour plusieurs tailles allant de 16x16 à 512x512, notre outil vous garantit d'obtenir le favicon parfait pour vos besoins de projet.
 
 ## Fonctionnalités principales
 
@@ -8,9 +8,9 @@ FaviconExtractor est un outil en ligne puissant et gratuit qui vous permet de v�
 - **Options de taille multiples** : Téléchargez des favicons en 13 tailles différentes, y compris des options populaires telles que 16x16, 32x32, 192x192 et 512x512.
 - **Téléchargements en un clic** : Téléchargez facilement n'importe quelle taille de favicon d'un simple clic.
 - **Génération de code HTML** : Obtenez du code HTML prêt à l'emploi pour les tailles de favicon par défaut et plus grandes.
-- **Gratuit à utiliser** : Aucune inscription requise. Utilisez FaviconExtractor aussi souvent que vous le souhaitez, complètement gratuitement.
+- **Gratuit à utiliser** : Aucune inscription requise. Utilisez IMKKA 图标提取 aussi souvent que vous le souhaitez, complètement gratuitement.
 
-## Comment utiliser FaviconExtractor
+## Comment utiliser IMKKA 图标提取
 
 1. Entrez le domaine que vous souhaitez vérifier dans le champ de saisie (par exemple, www.example.com).
 2. Cliquez sur le bouton "Vérifier".
@@ -19,7 +19,7 @@ FaviconExtractor est un outil en ligne puissant et gratuit qui vous permet de v�
 5. Cliquez sur "Télécharger" à côté de la taille souhaitée pour enregistrer le favicon sur votre appareil.
 6. Copiez le code HTML fourni pour intégrer facilement le favicon sur votre propre site.
 
-## Pourquoi utiliser FaviconExtractor ?
+## Pourquoi utiliser IMKKA 图标提取 ?
 
 - **Gagnez du temps** : Pas besoin de chercher manuellement dans le code du site web ou les répertoires du serveur.
 - **Résultats complets** : Accédez à plusieurs tailles de favicon que vous pourriez ne pas trouver autrement.
@@ -29,7 +29,7 @@ FaviconExtractor est un outil en ligne puissant et gratuit qui vous permet de v�
 
 ## Disponibilité des tailles de favicon
 
-FaviconExtractor vérifie et récupère dynamiquement toutes les tailles de favicon disponibles pour tout site web donné. L'outil s'adapte à la mise en œuvre unique du favicon de chaque site, garantissant que vous accédez à toutes les tailles que le site web propose. Voici ce que vous devez savoir :
+IMKKA 图标提取 vérifie et récupère dynamiquement toutes les tailles de favicon disponibles pour tout site web donné. L'outil s'adapte à la mise en œuvre unique du favicon de chaque site, garantissant que vous accédez à toutes les tailles que le site web propose. Voici ce que vous devez savoir :
 
 - **Détection flexible** : Notre outil scanne une large gamme de tailles potentielles de favicon, de 16x16 à 512x512 et au-delà.
 - **Résultats spécifiques au site** : Les tailles disponibles varieront en fonction de ce que chaque site web a mis en œuvre.
@@ -51,4 +51,4 @@ Exemple de tailles potentielles que vous pourriez rencontrer :
 - 192x192
 - 512x512
 
-Rappelez-vous, cette liste est juste un exemple. Les tailles réelles disponibles seront uniques à chaque site web que vous vérifiez. FaviconExtractor garantit que vous voyez toutes les options de favicon que le site cible a à offrir, vous donnant la flexibilité de choisir la taille qui convient le mieux à vos exigences de projet.
+Rappelez-vous, cette liste est juste un exemple. Les tailles réelles disponibles seront uniques à chaque site web que vous vérifiez. IMKKA 图标提取 garantit que vous voyez toutes les options de favicon que le site cible a à offrir, vous donnant la flexibilité de choisir la taille qui convient le mieux à vos exigences de projet.

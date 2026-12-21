@@ -18,23 +18,23 @@
       "faq": {
         "qa1": {
           "question": "Was passiert, wenn eine Website kein Favicon hat?",
-          "answer": "Wenn FaviconExtractor kein Favicon für eine Website findet, stehen Sie nicht einfach mit leeren Händen da. \nStattdessen wird mithilfe des ersten Buchstabens des Domainnamens automatisch ein benutzerdefiniertes SVG-Symbol generiert. \nDadurch wird sichergestellt, dass Sie immer ein verwendbares Symbol erhalten, auch wenn eine Website kein eigenes Favicon eingerichtet hat. \nFolgendes passiert:\n\n\n1. FaviconExtractor sucht nach dem Favicon der Website.\n\n2. Wenn kein Favicon gefunden wird, wird ein einfaches, attraktives SVG-Symbol erstellt.\n\n3. Das SVG-Symbol zeigt den ersten Buchstaben des Domainnamens.\n\n4. Dieses generierte Symbol steht dann wie ein normales Favicon zum Herunterladen und Verwenden zur Verfügung.\n\n\nDiese Funktion ist besonders nützlich für:\n\n- Platzhaltersymbole während der Entwicklung einer Website\n\n- Behalten Sie ein einheitliches Erscheinungsbild Ihrer Lesezeichen oder Anwendungen bei, auch für Websites ohne Favoriten\n\n- Erstellen Sie schnell einfache buchstabenbasierte Symbole für verschiedene Zwecke\n\n\nDenken Sie daran, dass die Verwendung dieses generierten Symbols zwar kostenlos ist, es jedoch immer am besten ist, ein benutzerdefiniertes Favicon für Ihre eigenen Websites zu erstellen, um die Markenbekanntheit und das Benutzererlebnis zu verbessern."
+          "answer": "Wenn IMKKA 图标提取 kein Favicon für eine Website findet, stehen Sie nicht einfach mit leeren Händen da. \nStattdessen wird mithilfe des ersten Buchstabens des Domainnamens automatisch ein benutzerdefiniertes SVG-Symbol generiert. \nDadurch wird sichergestellt, dass Sie immer ein verwendbares Symbol erhalten, auch wenn eine Website kein eigenes Favicon eingerichtet hat. \nFolgendes passiert:\n\n\n1. IMKKA 图标提取 sucht nach dem Favicon der Website.\n\n2. Wenn kein Favicon gefunden wird, wird ein einfaches, attraktives SVG-Symbol erstellt.\n\n3. Das SVG-Symbol zeigt den ersten Buchstaben des Domainnamens.\n\n4. Dieses generierte Symbol steht dann wie ein normales Favicon zum Herunterladen und Verwenden zur Verfügung.\n\n\nDiese Funktion ist besonders nützlich für:\n\n- Platzhaltersymbole während der Entwicklung einer Website\n\n- Behalten Sie ein einheitliches Erscheinungsbild Ihrer Lesezeichen oder Anwendungen bei, auch für Websites ohne Favoriten\n\n- Erstellen Sie schnell einfache buchstabenbasierte Symbole für verschiedene Zwecke\n\n\nDenken Sie daran, dass die Verwendung dieses generierten Symbols zwar kostenlos ist, es jedoch immer am besten ist, ein benutzerdefiniertes Favicon für Ihre eigenen Websites zu erstellen, um die Markenbekanntheit und das Benutzererlebnis zu verbessern."
         },
         "qa2": {
-          "question": "Ist die Nutzung von FaviconExtractor kostenlos?",
-          "answer": "Ja, die Nutzung von FaviconExtractor ist völlig kostenlos. \nEs gibt keine versteckten Kosten oder Abonnementgebühren."
+          "question": "Ist die Nutzung von IMKKA 图标提取 kostenlos?",
+          "answer": "Ja, die Nutzung von IMKKA 图标提取 ist völlig kostenlos. \nEs gibt keine versteckten Kosten oder Abonnementgebühren."
         },
         "qa3": {
           "question": "Welche Favicon-Größen kann ich herunterladen?\n",
-          "answer": "FaviconExtractor prüft dynamisch alle verfügbaren Favicon-Größen auf einer bestimmten Website. Die Größen können von 16x16 Pixel bis zu 512x512 Pixel oder sogar noch größer reichen, je nachdem, was die Website anbietet.\n"
+          "answer": "IMKKA 图标提取 prüft dynamisch alle verfügbaren Favicon-Größen auf einer bestimmten Website. Die Größen können von 16x16 Pixel bis zu 512x512 Pixel oder sogar noch größer reichen, je nachdem, was die Website anbietet.\n"
         },
         "qa4": {
           "question": "Kann ich die Favicons, die ich herunterlade, für meine eigene Website verwenden?",
-          "answer": "Obwohl FaviconExtractor das Herunterladen von Favicons erleichtert, ist es wichtig, die Urheberrechtsgesetze zu respektieren. \nDie von Ihnen heruntergeladenen Favoriten sind in der Regel Eigentum der jeweiligen Websites. \nWenn Sie ein heruntergeladenes Favicon für andere als persönliche Zwecke verwenden, stellen Sie sicher, dass Sie die Erlaubnis des ursprünglichen Website-Eigentümers haben."
+          "answer": "Obwohl IMKKA 图标提取 das Herunterladen von Favicons erleichtert, ist es wichtig, die Urheberrechtsgesetze zu respektieren. \nDie von Ihnen heruntergeladenen Favoriten sind in der Regel Eigentum der jeweiligen Websites. \nWenn Sie ein heruntergeladenes Favicon für andere als persönliche Zwecke verwenden, stellen Sie sicher, dass Sie die Erlaubnis des ursprünglichen Website-Eigentümers haben."
         },
         "qa5": {
           "question": "Kann ich mehrere Websites gleichzeitig überprüfen?",
-          "answer": "Derzeit überprüft FaviconExtractor jeweils eine Website. \nFür Massenprüfungen müssen Sie jede Domain separat eingeben."
+          "answer": "Derzeit überprüft IMKKA 图标提取 jeweils eine Website. \nFür Massenprüfungen müssen Sie jede Domain separat eingeben."
         },
         "title": "Häufig gestellte Fragen"
       },

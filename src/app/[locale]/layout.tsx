@@ -2,7 +2,6 @@
 import { appConfig, type LocaleType } from "@/config";
 import getRequestConfig from "@/i18n";
 import { cn, createAlternates } from "@/lib/utils";
-import { GoogleAnalytics } from '@next/third-parties/google';
 import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
@@ -27,7 +26,7 @@ export async function generateMetadata({ params }:{ params: any }): Promise<Meta
     title: {
       absolute: t('frontend.meta.default.title'),
       default: t('frontend.meta.default.title'),
-      template: `%s - ${appConfig.appRootDomain}`,
+      template: `%s - ${appConfig.appName}`,
     },
     description: t('frontend.meta.default.description'),
     alternates: createAlternates({  headers: headersList })
@@ -68,7 +67,6 @@ export default async function RootLayout({
           {children}
           </ThemeProvider>
         </NextIntlClientProvider>
-        {appConfig.gaId && <GoogleAnalytics gaId={appConfig.gaId} />}
       </body>
     </html>
   );

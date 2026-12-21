@@ -1,15 +1,14 @@
 
 const locales = ['en', 'es', 'de_DE', 'fr', 'it', 'nl', 'pl', 'pt', 'sv', 'tr', 'ru', 'zh', 'ja', "ko"] as const;
-const defaultLocale = "en" as const;
+const defaultLocale = "zh" as const;
 
 export type LocaleType = typeof locales[number];
 
 export const appConfig = {
-  appDomain: process.env.NODE_ENV === 'development' ? "127.0.0.1:3000" : "www.faviconextractor.com",
-  appRootDomain: "faviconextractor.com",
-  appName: "Favicon Extractor",
-  appDescription: "FaviconExtractor",
-  gaId: process.env.NEXT_PUBLIC_GA_ID || "G-H5ZKZ7KTHT",
+  appDomain: process.env.NODE_ENV === 'development' ? "127.0.0.1:3000" : "icon.imkka.cn",
+  appRootDomain: "imkka.cn",
+  appName: "IMKKA 图标提取",
+  appDescription: "输入域名，提取任意网站的 favicon 图标，支持多尺寸下载与 HTML 代码生成",
   i18n: {
     locales,
     defaultLocale,

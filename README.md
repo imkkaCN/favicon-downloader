@@ -1,3 +1,8 @@
+# IMKKA 图标提取 (icon.imkka.cn)
+
+> 本仓库是 [seadfeng/favicon-downloader](https://github.com/seadfeng/favicon-downloader) 的 fork 二次开发版（MIT License，署名见 MIT-LICENSE 与页脚），由 [imkkaCN](https://github.com/imkkaCN) 维护：品牌改为 IMKKA 图标提取（小机器人 K、紫色 #6C4CF1）、默认中文、移除原站统计/打赏/外链，部署于 Cloudflare Pages + ESA，主域名 icon.imkka.cn，关联 [imkka.cn](https://imkka.cn) 与 [hexkk.com](https://hexkk.com)。
+
+---
 # Favicon Downloader: Your Ultimate Favicon Checking & Downloading Tool
 
 Are you a developer, designer, or webmaster looking for an easy way to check and download favicons from any website? Look no further! FaviconExtractor is here to simplify your workflow and save you valuable time.

@@ -18,23 +18,23 @@
       "faq": {
         "qa1": {
           "question": "¿Qué pasa si un sitio web no tiene favicon?",
-          "answer": "Si FaviconExtractor no puede encontrar un favicon para un sitio web, no lo dejará con las manos vacías. \nEn cambio, genera automáticamente un ícono SVG personalizado usando la primera letra del nombre de dominio. \nEsto garantiza que siempre obtendrá un ícono utilizable, incluso cuando un sitio web no haya configurado su propio favicon. \nEsto es lo que sucede:\n\n\n1. FaviconExtractor busca el favicon del sitio web.\n\n2. Si no se encuentra ningún favicon, crea un icono SVG simple y atractivo.\n\n3. El ícono SVG presenta la primera letra del nombre de dominio.\n\n4. Este ícono generado estará disponible para descargar y usar, como un favicon normal.\n\n\nEsta característica es particularmente útil para:\n\n- Iconos de marcador de posición mientras desarrollas un sitio web\n\n- Mantener una apariencia consistente en tus favoritos o aplicaciones, incluso para sitios sin favicons\n\n- Creación rápida de íconos simples basados ​​en letras para diversos propósitos\n\n\nRecuerde, si bien este ícono generado es de uso gratuito, siempre es mejor crear un favicon personalizado para sus propios sitios web para mejorar el reconocimiento de la marca y la experiencia del usuario."
+          "answer": "Si IMKKA 图标提取 no puede encontrar un favicon para un sitio web, no lo dejará con las manos vacías. \nEn cambio, genera automáticamente un ícono SVG personalizado usando la primera letra del nombre de dominio. \nEsto garantiza que siempre obtendrá un ícono utilizable, incluso cuando un sitio web no haya configurado su propio favicon. \nEsto es lo que sucede:\n\n\n1. IMKKA 图标提取 busca el favicon del sitio web.\n\n2. Si no se encuentra ningún favicon, crea un icono SVG simple y atractivo.\n\n3. El ícono SVG presenta la primera letra del nombre de dominio.\n\n4. Este ícono generado estará disponible para descargar y usar, como un favicon normal.\n\n\nEsta característica es particularmente útil para:\n\n- Iconos de marcador de posición mientras desarrollas un sitio web\n\n- Mantener una apariencia consistente en tus favoritos o aplicaciones, incluso para sitios sin favicons\n\n- Creación rápida de íconos simples basados ​​en letras para diversos propósitos\n\n\nRecuerde, si bien este ícono generado es de uso gratuito, siempre es mejor crear un favicon personalizado para sus propios sitios web para mejorar el reconocimiento de la marca y la experiencia del usuario."
         },
         "qa2": {
-          "question": "¿FaviconExtractor es de uso gratuito?",
-          "answer": "Sí, FaviconExtractor es de uso completamente gratuito. \nNo hay cargos ocultos ni tarifas de suscripción."
+          "question": "¿IMKKA 图标提取 es de uso gratuito?",
+          "answer": "Sí, IMKKA 图标提取 es de uso completamente gratuito. \nNo hay cargos ocultos ni tarifas de suscripción."
         },
         "qa3": {
           "question": "¿Qué tamaños de favicon puedo descargar?\n",
-          "answer": "FaviconExtractor verifica dinámicamente todos los tamaños de favicon disponibles en un sitio web dado. Los tamaños pueden variar desde 16x16 píxeles hasta 512x512 píxeles o incluso más grandes, dependiendo de lo que ofrezca el sitio web.\n"
+          "answer": "IMKKA 图标提取 verifica dinámicamente todos los tamaños de favicon disponibles en un sitio web dado. Los tamaños pueden variar desde 16x16 píxeles hasta 512x512 píxeles o incluso más grandes, dependiendo de lo que ofrezca el sitio web.\n"
         },
         "qa4": {
           "question": "¿Puedo usar los favicons que descargo para mi propio sitio web?",
-          "answer": "Si bien FaviconExtractor facilita la descarga de favicons, es importante respetar las leyes de derechos de autor. \nLos favicons que descargas suelen ser propiedad de sus respectivos sitios web. \nSi está utilizando un favicon descargado para algo que no sea una referencia personal, asegúrese de tener el permiso del propietario original del sitio web."
+          "answer": "Si bien IMKKA 图标提取 facilita la descarga de favicons, es importante respetar las leyes de derechos de autor. \nLos favicons que descargas suelen ser propiedad de sus respectivos sitios web. \nSi está utilizando un favicon descargado para algo que no sea una referencia personal, asegúrese de tener el permiso del propietario original del sitio web."
         },
         "qa5": {
           "question": "¿Puedo consultar varios sitios web a la vez?",
-          "answer": "Actualmente, FaviconExtractor comprueba un sitio web a la vez. \nPara verificaciones masivas, deberá ingresar cada dominio por separado."
+          "answer": "Actualmente, IMKKA 图标提取 comprueba un sitio web a la vez. \nPara verificaciones masivas, deberá ingresar cada dominio por separado."
         },
         "title": "Preguntas frecuentes"
       },

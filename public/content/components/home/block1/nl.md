@@ -1,6 +1,6 @@
-## Wat is FaviconExtractor?
+## Wat is IMKKA 图标提取?
 
-FaviconExtractor is een krachtige en gratis online tool waarmee je onmiddellijk favicons van elke website kunt controleren en downloaden. Met ondersteuning voor meerdere maten variërend van 16x16 tot 512x512, garandeert onze tool dat je de perfecte favicon krijgt voor jouw projectbehoeften.
+IMKKA 图标提取 is een krachtige en gratis online tool waarmee je onmiddellijk favicons van elke website kunt controleren en downloaden. Met ondersteuning voor meerdere maten variërend van 16x16 tot 512x512, garandeert onze tool dat je de perfecte favicon krijgt voor jouw projectbehoeften.
 
 ## Belangrijkste functies
 
@@ -8,9 +8,9 @@ FaviconExtractor is een krachtige en gratis online tool waarmee je onmiddellijk 
 - **Meerdere formatenopties**: Download favicons in 13 verschillende maten, waaronder populaire opties zoals 16x16, 32x32, 192x192 en 512x512.
 - **Een-klik-downloads**: Download eenvoudig elk formaat favicon met een enkele klik.
 - **HTML-codegeneratie**: Verkrijg kant-en-klare HTML-code voor zowel de standaard- als de grotere faviconformaten.
-- **Gratis te gebruiken**: Geen registratie vereist. Gebruik FaviconExtractor zo vaak je wilt, helemaal gratis.
+- **Gratis te gebruiken**: Geen registratie vereist. Gebruik IMKKA 图标提取 zo vaak je wilt, helemaal gratis.
 
-## Hoe FaviconExtractor te gebruiken
+## Hoe IMKKA 图标提取 te gebruiken
 
 1. Voer het domein in dat je wilt controleren in het invoerveld (bijvoorbeeld www.example.com).
 2. Klik op de knop "Controleren".
@@ -19,7 +19,7 @@ FaviconExtractor is een krachtige en gratis online tool waarmee je onmiddellijk 
 5. Klik op "Downloaden" naast de gewenste grootte om de favicon op je apparaat op te slaan.
 6. Kopieer de verstrekte HTML-code om de favicon eenvoudig op je eigen site te integreren.
 
-## Waarom FaviconExtractor gebruiken?
+## Waarom IMKKA 图标提取 gebruiken?
 
 - **Tijd besparen**: Geen noodzaak om handmatig door de websitecode of servermappen te zoeken.
 - **Volledige resultaten**: Toegang tot meerdere faviconformaten die je misschien niet anders zou vinden.
@@ -29,7 +29,7 @@ FaviconExtractor is een krachtige en gratis online tool waarmee je onmiddellijk 
 
 ## Beschikbaarheid van faviconformaten
 
-FaviconExtractor controleert en haalt dynamisch alle beschikbare faviconformaten op voor elke opgegeven website. De tool past zich aan de unieke implementatie van favicons van elke site aan, zodat je toegang hebt tot alle formaten die de website biedt. Dit moet je weten:
+IMKKA 图标提取 controleert en haalt dynamisch alle beschikbare faviconformaten op voor elke opgegeven website. De tool past zich aan de unieke implementatie van favicons van elke site aan, zodat je toegang hebt tot alle formaten die de website biedt. Dit moet je weten:
 
 - **Flexibele detectie**: Onze tool scant een breed scala aan potentiële faviconformaten, van 16x16 tot 512x512 en meer.
 - **Site-specifieke resultaten**: De beschikbare formaten variëren afhankelijk van wat elke website heeft geïmplementeerd.
@@ -51,6 +51,6 @@ Voorbeeld van potentiële formaten die je kunt tegenkomen:
 - 192x192
 - 512x512
 
-Houd er rekening mee dat deze lijst slechts een voorbeeld is. De daadwerkelijk beschikbare formaten zijn uniek voor elke website die je controleert. FaviconExtractor zorgt ervoor dat je alle faviconopties ziet die de doelwebsite te bieden heeft, waardoor je de flexibiliteit hebt om het formaat te kiezen dat het beste past bij jouw projectvereisten.
+Houd er rekening mee dat deze lijst slechts een voorbeeld is. De daadwerkelijk beschikbare formaten zijn uniek voor elke website die je controleert. IMKKA 图标提取 zorgt ervoor dat je alle faviconopties ziet die de doelwebsite te bieden heeft, waardoor je de flexibiliteit hebt om het formaat te kiezen dat het beste past bij jouw projectvereisten.
 
 

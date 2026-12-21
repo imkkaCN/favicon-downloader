@@ -1,6 +1,6 @@
-## Was ist FaviconExtractor?
+## Was ist IMKKA 图标提取?
 
-FaviconExtractor ist ein leistungsstarkes, kostenloses Online-Tool, mit dem Sie sofort Favicons von jeder Website überprüfen und herunterladen können. Mit Unterstützung für mehrere Größen von 16x16 bis 512x512 stellt unser Tool sicher, dass Sie das perfekte Favicon für Ihre Projektanforderungen erhalten.
+IMKKA 图标提取 ist ein leistungsstarkes, kostenloses Online-Tool, mit dem Sie sofort Favicons von jeder Website überprüfen und herunterladen können. Mit Unterstützung für mehrere Größen von 16x16 bis 512x512 stellt unser Tool sicher, dass Sie das perfekte Favicon für Ihre Projektanforderungen erhalten.
 
 ## Hauptfunktionen
 
@@ -8,9 +8,9 @@ FaviconExtractor ist ein leistungsstarkes, kostenloses Online-Tool, mit dem Sie 
 - **Mehrere Größenoptionen**: Laden Sie Favicons in 13 verschiedenen Größen herunter, einschließlich beliebter Optionen wie 16x16, 32x32, 192x192 und 512x512.
 - **Ein-Klick-Downloads**: Laden Sie ganz einfach jede Favicon-Größe mit einem einzigen Klick herunter.
 - **HTML-Code-Generierung**: Erhalten Sie sofort einsatzbereiten HTML-Code für Standard- und größere Favicon-Größen.
-- **Kostenlos nutzbar**: Keine Registrierung erforderlich. Nutzen Sie FaviconExtractor so oft Sie möchten, völlig kostenlos.
+- **Kostenlos nutzbar**: Keine Registrierung erforderlich. Nutzen Sie IMKKA 图标提取 so oft Sie möchten, völlig kostenlos.
 
-## Wie man FaviconExtractor benutzt
+## Wie man IMKKA 图标提取 benutzt
 
 1. Geben Sie die zu überprüfende Domain in das Eingabefeld ein (z.B. www.example.com).
 2. Klicken Sie auf die Schaltfläche "Prüfen".
@@ -19,7 +19,7 @@ FaviconExtractor ist ein leistungsstarkes, kostenloses Online-Tool, mit dem Sie 
 5. Klicken Sie neben einer beliebigen Größe auf "Herunterladen", um das Favicon auf Ihrem Gerät zu speichern.
 6. Kopieren Sie den bereitgestellten HTML-Code, um das Favicon einfach auf Ihrer eigenen Website zu implementieren.
 
-## Warum FaviconExtractor verwenden?
+## Warum IMKKA 图标提取 verwenden?
 
 - **Zeitersparnis**: Keine Notwendigkeit, manuell durch Website-Code oder Server-Verzeichnisse zu suchen.
 - **Umfassende Ergebnisse**: Erhalten Sie Zugriff auf mehrere Favicon-Größen, die Sie sonst möglicherweise nicht finden würden.
@@ -29,7 +29,7 @@ FaviconExtractor ist ein leistungsstarkes, kostenloses Online-Tool, mit dem Sie 
 
 ## Verfügbarkeit von Favicon-Größen
 
-FaviconExtractor prüft und ruft dynamisch alle verfügbaren Favicon-Größen für jede gegebene Website ab. Das Tool passt sich der einzigartigen Favicon-Implementierung jeder Site an und stellt sicher, dass Sie Zugriff auf alle Größen haben, die die Website anbietet. Hier ist, was Sie wissen müssen:
+IMKKA 图标提取 prüft und ruft dynamisch alle verfügbaren Favicon-Größen für jede gegebene Website ab. Das Tool passt sich der einzigartigen Favicon-Implementierung jeder Site an und stellt sicher, dass Sie Zugriff auf alle Größen haben, die die Website anbietet. Hier ist, was Sie wissen müssen:
 
 - **Flexible Erkennung**: Unser Tool scannt eine breite Palette potenzieller Favicon-Größen, von der Standard-Größe 16x16 bis zu 512x512 und darüber hinaus.
 - **Seitenspezifische Ergebnisse**: Die verfügbaren Größen variieren je nachdem, was jede Website implementiert hat.
@@ -51,4 +51,4 @@ Beispiele für mögliche Größen, auf die Sie stoßen könnten:
 - 192x192
 - 512x512
 
-Denken Sie daran, dass diese Liste nur ein Beispiel ist. Die tatsächlich verfügbaren Größen sind für jede Website, die Sie überprüfen, einzigartig. FaviconExtractor stellt sicher, dass Sie alle Favicon-Optionen sehen, die die Zielwebsite zu bieten hat, und gibt Ihnen die Flexibilität, die Größe zu wählen, die am besten zu Ihren Projektanforderungen passt.
+Denken Sie daran, dass diese Liste nur ein Beispiel ist. Die tatsächlich verfügbaren Größen sind für jede Website, die Sie überprüfen, einzigartig. IMKKA 图标提取 stellt sicher, dass Sie alle Favicon-Optionen sehen, die die Zielwebsite zu bieten hat, und gibt Ihnen die Flexibilität, die Größe zu wählen, die am besten zu Ihren Projektanforderungen passt.

@@ -1,6 +1,6 @@
-## O que é o FaviconExtractor?
+## O que é o IMKKA 图标提取?
 
-O FaviconExtractor é uma ferramenta online poderosa e gratuita que permite verificar e baixar instantaneamente favicons de qualquer site. Com suporte para vários tamanhos, variando de 16x16 a 512x512, nossa ferramenta garante que você obtenha o favicon perfeito para suas necessidades de projeto.
+O IMKKA 图标提取 é uma ferramenta online poderosa e gratuita que permite verificar e baixar instantaneamente favicons de qualquer site. Com suporte para vários tamanhos, variando de 16x16 a 512x512, nossa ferramenta garante que você obtenha o favicon perfeito para suas necessidades de projeto.
 
 ## Principais Recursos
 
@@ -8,9 +8,9 @@ O FaviconExtractor é uma ferramenta online poderosa e gratuita que permite veri
 - **Opções de Tamanhos Múltiplos**: Baixe favicons em 13 tamanhos diferentes, incluindo opções populares como 16x16, 32x32, 192x192 e 512x512.
 - **Downloads com Um Clique**: Baixe facilmente qualquer tamanho de favicon com um único clique.
 - **Geração de Código HTML**: Obtenha código HTML pronto para uso para tamanhos de favicon padrão e maiores.
-- **Gratuito para Usar**: Sem necessidade de registro. Use o FaviconExtractor sempre que precisar, totalmente gratuito.
+- **Gratuito para Usar**: Sem necessidade de registro. Use o IMKKA 图标提取 sempre que precisar, totalmente gratuito.
 
-## Como Usar o FaviconExtractor
+## Como Usar o IMKKA 图标提取
 
 1. Digite o domínio que você deseja verificar no campo de entrada (por exemplo, www.example.com).
 2. Clique no botão "Verificar".
@@ -19,7 +19,7 @@ O FaviconExtractor é uma ferramenta online poderosa e gratuita que permite veri
 5. Clique em "Baixar" ao lado do tamanho desejado para salvar o favicon em seu dispositivo.
 6. Copie o código HTML fornecido para integrar facilmente o favicon em seu próprio site.
 
-## Por que Usar o FaviconExtractor?
+## Por que Usar o IMKKA 图标提取?
 
 - **Economize Tempo**: Não é necessário procurar manualmente no código do site ou nos diretórios do servidor.
 - **Resultados Abrangentes**: Acesse vários tamanhos de favicon que você pode não encontrar de outra forma.
@@ -29,7 +29,7 @@ O FaviconExtractor é uma ferramenta online poderosa e gratuita que permite veri
 
 ## Disponibilidade dos Tamanhos de Favicon
 
-O FaviconExtractor verifica e recupera dinamicamente todos os tamanhos de favicon disponíveis para qualquer site. A ferramenta se adapta à implementação única de favicon de cada site, garantindo que você tenha acesso a todos os tamanhos que o site oferece. Aqui está o que você precisa saber:
+O IMKKA 图标提取 verifica e recupera dinamicamente todos os tamanhos de favicon disponíveis para qualquer site. A ferramenta se adapta à implementação única de favicon de cada site, garantindo que você tenha acesso a todos os tamanhos que o site oferece. Aqui está o que você precisa saber:
 
 - **Detecção Flexível**: Nossa ferramenta examina uma ampla gama de tamanhos potenciais de favicon, de 16x16 a 512x512 e além.
 - **Resultados Específicos do Site**: Os tamanhos disponíveis variarão dependendo do que cada site implementou.
@@ -51,6 +51,6 @@ Exemplos de tamanhos potenciais que você pode encontrar:
 - 192x192
 - 512x512
 
-Lembre-se, esta lista é apenas um exemplo. Os tamanhos reais disponíveis serão únicos para cada site que você verificar. O FaviconExtractor garante que você veja todas as opções de favicon que o site alvo tem a oferecer, dando a flexibilidade para escolher o tamanho que melhor se adapta aos requisitos do seu projeto.
+Lembre-se, esta lista é apenas um exemplo. Os tamanhos reais disponíveis serão únicos para cada site que você verificar. O IMKKA 图标提取 garante que você veja todas as opções de favicon que o site alvo tem a oferecer, dando a flexibilidade para escolher o tamanho que melhor se adapta aos requisitos do seu projeto.
 
 

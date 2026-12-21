@@ -4,23 +4,23 @@
       "faq": {
         "qa5": {
           "question": "Posso controllare più siti web contemporaneamente?",
-          "answer": "Attualmente, FaviconExtractor controlla un sito Web alla volta. \nPer i controlli collettivi, dovrai inserire ciascun dominio separatamente."
+          "answer": "Attualmente, IMKKA 图标提取 controlla un sito Web alla volta. \nPer i controlli collettivi, dovrai inserire ciascun dominio separatamente."
         },
         "qa4": {
-          "answer": "Sebbene FaviconExtractor semplifichi il download delle favicon, è importante rispettare le leggi sul copyright. \nLe favicon scaricate sono in genere di proprietà dei rispettivi siti Web. \nSe utilizzi una favicon scaricata per scopi diversi dal riferimento personale, assicurati di avere l'autorizzazione del proprietario del sito web originale.",
+          "answer": "Sebbene IMKKA 图标提取 semplifichi il download delle favicon, è importante rispettare le leggi sul copyright. \nLe favicon scaricate sono in genere di proprietà dei rispettivi siti Web. \nSe utilizzi una favicon scaricata per scopi diversi dal riferimento personale, assicurati di avere l'autorizzazione del proprietario del sito web originale.",
           "question": "Posso utilizzare le favicon che scarico per il mio sito web?"
         },
         "qa2": {
-          "answer": "Sì, FaviconExtractor è completamente gratuito. \nNon ci sono costi nascosti o costi di abbonamento.",
-          "question": "FaviconExtractor è gratuito?"
+          "answer": "Sì, IMKKA 图标提取 è completamente gratuito. \nNon ci sono costi nascosti o costi di abbonamento.",
+          "question": "IMKKA 图标提取 è gratuito?"
         },
         "qa1": {
-          "answer": "Se FaviconExtractor non riesce a trovare una favicon per un sito web, non ti lascia semplicemente a mani vuote. \nInvece, genera automaticamente un'icona SVG personalizzata utilizzando la prima lettera del nome di dominio. \nCiò garantisce di ottenere sempre un'icona utilizzabile, anche quando un sito Web non ha impostato la propria favicon. \nEcco cosa succede:\n\n\n1. FaviconExtractor cerca la favicon del sito web.\n\n2. Se non viene trovata alcuna favicon, crea un'icona SVG semplice e attraente.\n\n3. L'icona SVG presenta la prima lettera del nome di dominio.\n\n4. L'icona generata sarà quindi disponibile per il download e l'utilizzo, proprio come una normale favicon.\n\n\nQuesta funzionalità è particolarmente utile per:\n\n- Icone segnaposto durante lo sviluppo di un sito web\n\n- Mantenere un aspetto coerente nei tuoi segnalibri o applicazioni, anche per i siti senza favicon\n\n- Creazione rapida di semplici icone basate su lettere per vari scopi\n\n\nRicorda, sebbene l'uso di questa icona generata sia gratuito, è sempre meglio creare una favicon personalizzata per i tuoi siti Web per migliorare il riconoscimento del marchio e l'esperienza dell'utente.",
+          "answer": "Se IMKKA 图标提取 non riesce a trovare una favicon per un sito web, non ti lascia semplicemente a mani vuote. \nInvece, genera automaticamente un'icona SVG personalizzata utilizzando la prima lettera del nome di dominio. \nCiò garantisce di ottenere sempre un'icona utilizzabile, anche quando un sito Web non ha impostato la propria favicon. \nEcco cosa succede:\n\n\n1. IMKKA 图标提取 cerca la favicon del sito web.\n\n2. Se non viene trovata alcuna favicon, crea un'icona SVG semplice e attraente.\n\n3. L'icona SVG presenta la prima lettera del nome di dominio.\n\n4. L'icona generata sarà quindi disponibile per il download e l'utilizzo, proprio come una normale favicon.\n\n\nQuesta funzionalità è particolarmente utile per:\n\n- Icone segnaposto durante lo sviluppo di un sito web\n\n- Mantenere un aspetto coerente nei tuoi segnalibri o applicazioni, anche per i siti senza favicon\n\n- Creazione rapida di semplici icone basate su lettere per vari scopi\n\n\nRicorda, sebbene l'uso di questa icona generata sia gratuito, è sempre meglio creare una favicon personalizzata per i tuoi siti Web per migliorare il riconoscimento del marchio e l'esperienza dell'utente.",
           "question": "Cosa succede se un sito web non ha una favicon?"
         },
         "qa3": {
           "question": "Quali dimensioni delle favicon posso scaricare?",
-          "answer": "FaviconExtractor controlla dinamicamente tutte le dimensioni delle favicon disponibili su un determinato sito web. \nLe dimensioni possono variare da 16x16 pixel fino a 512x512 pixel o anche maggiori, a seconda di ciò che offre il sito web."
+          "answer": "IMKKA 图标提取 controlla dinamicamente tutte le dimensioni delle favicon disponibili su un determinato sito web. \nLe dimensioni possono variare da 16x16 pixel fino a 512x512 pixel o anche maggiori, a seconda di ciò che offre il sito web."
         },
         "title": "Domande frequenti"
       },
